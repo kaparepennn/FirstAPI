@@ -28,4 +28,4 @@ if __name__== "__main__":
 
 #Publicar esto en GitHub como PRO
 #Primero debemos autenticarnos, escribimos en la terminal git add . y luego git status, luego git commit -m y un comentario entre comillas
-#Luego c
+#Luego git push origin main
